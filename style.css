@@ -19,7 +19,8 @@
   --font-mono: "DM Mono", monospace;
 
   /* Font size */
-  --font-size-base: 14px;
+  --font-size-md: 0.875rem;
+  --font-size-sm: 0.75rem;
 }
 
 * {
@@ -155,7 +156,7 @@ nav ul li a:focus-visible {
 .card-title {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .degree {
@@ -165,13 +166,13 @@ nav ul li a:focus-visible {
 .card-description {
   color: var(--color-text-weather);
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 /* Sidebar footer */
 footer {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 footer span:last-of-type {
@@ -203,7 +204,7 @@ main {
 .main-titles span {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   letter-spacing: 2px;
 }
 
@@ -282,7 +283,7 @@ main {
 .receipt-headline span {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 .receipt-headline h2 {
@@ -298,7 +299,7 @@ main {
   gap: 4px;
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 .receipt-number span:last-of-type {
@@ -320,7 +321,7 @@ main {
 .check-title {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   text-align: center;
 }
 
@@ -334,7 +335,7 @@ main {
 .check-time {
   color: var(--color-text);
   font-family: var(--font-sans);
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-md);
   text-align: center;
 }
 
@@ -350,7 +351,7 @@ main {
   padding: 2px 0;
   color: var(--color-secondary);
   font-family: var(--font-sans);
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-md);
 }
 
 .invoice li:last-of-type {
@@ -377,7 +378,7 @@ main {
 .total-paid-label {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-md);
   letter-spacing: 1px;
 }
 
@@ -395,7 +396,7 @@ main {
 .total-bottom-currencies {
   color: var(--color-text-weather);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 /* Welcome card */
@@ -432,7 +433,7 @@ main {
 .welcome-card-title {
   color: var(--color-button-text);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   letter-spacing: 1px;
 }
 
@@ -472,7 +473,7 @@ main {
 
 .bottom-label {
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--font-size-sm);
 }
 
 .place {
@@ -530,7 +531,7 @@ main {
 }
 
 .info-label {
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-md);
   font-weight: 500;
   letter-spacing: 1px;
   font-family: var(--font-mono);
@@ -549,7 +550,7 @@ main {
 }
 
 .info-subtitle {
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   font-family: var(--font-sans);
   color: var(--color-text-weather);
   letter-spacing: 0.5px;
@@ -609,7 +610,7 @@ main {
   border: 0.5px solid var(--color-text-weather);
   color: var(--color-text-weather);
   background-color: transparent;
-  font-size: 10px;
+  font-size: 0.625rem;
   border-radius: 50px;
   padding: 2px 8px;
 }
