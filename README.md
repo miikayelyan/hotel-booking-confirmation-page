@@ -64,4 +64,4 @@ I used Claude to write the responsive CSS, debug image paths on GitHub Pages, an
 ## Author
 
 - GitHub - [@miikayelyan](https://github.com/miikayelyan)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/miikayelyan)
+- Frontend Mentor - [@miikayelyan](https://www.frontendmentor.io/profile/miikayelyan)
